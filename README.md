@@ -1,7 +1,7 @@
 # PDF
 
 <!-- crenspire:header -->
-[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-pdf.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-pdf) ![Laravel Go 0.3](https://img.shields.io/badge/Laravel%20Go-0.3-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-pdf.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-pdf) ![Laravel Go 0.4](https://img.shields.io/badge/Laravel%20Go-0.4-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Rust: [crenspire/laravel-rust-pdf](https://github.com/crenspire/laravel-rust-pdf).
 
@@ -11,7 +11,7 @@ Also available for Laravel Rust: [crenspire/laravel-rust-pdf](https://github.com
 Generate PDFs from your views in [Laravel Go](https://laravel.com/go), in the spirit of `spatie/laravel-pdf` and `barryvdh/laravel-dompdf`. You write the document as an ordinary `html/template` view, and a driver prints it with Chromium, either a headless Chrome on the same machine or a [Gotenberg](https://gotenberg.dev) server.
 
 > [!NOTE]
-> Laravel Go is in beta (0.x). This package targets `go.laravel.com` v0.3 and may need changes when the framework releases breaking changes.
+> Laravel Go is in beta (0.x). This package targets `go.laravel.com` v0.4 and may need changes when the framework releases breaking changes.
 
 - [Installation](#installation)
 - [Configuration](#configuration)
